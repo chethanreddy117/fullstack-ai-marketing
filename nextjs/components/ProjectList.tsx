@@ -4,7 +4,7 @@ import { Project } from "@/server/db/schema";
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { getTimeDifference } from "@/utils/timeUtils";
-import { FileIcon, Sparkles, Text, Plus, ArrowRight } from "lucide-react";
+import { FileIcon, Sparkles, Text, ArrowRight } from "lucide-react";
 
 type ProjectStatus = {
   fileCount: number;
