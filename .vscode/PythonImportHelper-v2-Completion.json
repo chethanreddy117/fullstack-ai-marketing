@@ -1,0 +1,524 @@
+[
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "aiohttp",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "aiohttp",
+        "description": "aiohttp",
+        "detail": "aiohttp",
+        "documentation": {}
+    },
+    {
+        "label": "HEADERS",
+        "importPath": "asset_processing_service.config",
+        "description": "asset_processing_service.config",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "asset_processing_service.config",
+        "description": "asset_processing_service.config",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "asset_processing_service.config",
+        "description": "asset_processing_service.config",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "asset_processing_service.config",
+        "description": "asset_processing_service.config",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "asset_processing_service.config",
+        "description": "asset_processing_service.config",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "Asset",
+        "importPath": "asset_processing_service.models",
+        "description": "asset_processing_service.models",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.models",
+        "documentation": {}
+    },
+    {
+        "label": "AssetProcessingJob",
+        "importPath": "asset_processing_service.models",
+        "description": "asset_processing_service.models",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.models",
+        "documentation": {}
+    },
+    {
+        "label": "AssetProcessingJob",
+        "importPath": "asset_processing_service.models",
+        "description": "asset_processing_service.models",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.models",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "asset_processing_service.logger",
+        "description": "asset_processing_service.logger",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.logger",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "asset_processing_service.logger",
+        "description": "asset_processing_service.logger",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.logger",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "asset_processing_service.logger",
+        "description": "asset_processing_service.logger",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.logger",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "asset_processing_service.logger",
+        "description": "asset_processing_service.logger",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.logger",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "tiktoken",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tiktoken",
+        "description": "tiktoken",
+        "detail": "tiktoken",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_asset",
+        "importPath": "asset_processing_service.api_client",
+        "description": "asset_processing_service.api_client",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.api_client",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_asset_file",
+        "importPath": "asset_processing_service.api_client",
+        "description": "asset_processing_service.api_client",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.api_client",
+        "documentation": {}
+    },
+    {
+        "label": "update_asset_content",
+        "importPath": "asset_processing_service.api_client",
+        "description": "asset_processing_service.api_client",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.api_client",
+        "documentation": {}
+    },
+    {
+        "label": "update_job_heartbeat",
+        "importPath": "asset_processing_service.api_client",
+        "description": "asset_processing_service.api_client",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.api_client",
+        "documentation": {}
+    },
+    {
+        "label": "update_job_details",
+        "importPath": "asset_processing_service.api_client",
+        "description": "asset_processing_service.api_client",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.api_client",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_jobs",
+        "importPath": "asset_processing_service.api_client",
+        "description": "asset_processing_service.api_client",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.api_client",
+        "documentation": {}
+    },
+    {
+        "label": "update_job_details",
+        "importPath": "asset_processing_service.api_client",
+        "description": "asset_processing_service.api_client",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.api_client",
+        "documentation": {}
+    },
+    {
+        "label": "extract_audio_and_split",
+        "importPath": "asset_processing_service.media_processor",
+        "description": "asset_processing_service.media_processor",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.media_processor",
+        "documentation": {}
+    },
+    {
+        "label": "split_audio_file",
+        "importPath": "asset_processing_service.media_processor",
+        "description": "asset_processing_service.media_processor",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.media_processor",
+        "documentation": {}
+    },
+    {
+        "label": "transcribe_chunks",
+        "importPath": "asset_processing_service.media_processor",
+        "description": "asset_processing_service.media_processor",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.media_processor",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "defaultdict",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "process_job",
+        "importPath": "asset_processing_service.job_processor",
+        "description": "asset_processing_service.job_processor",
+        "isExtraImport": true,
+        "detail": "asset_processing_service.job_processor",
+        "documentation": {}
+    },
+    {
+        "label": "shutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shutil",
+        "description": "shutil",
+        "detail": "shutil",
+        "documentation": {}
+    },
+    {
+        "label": "tempfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tempfile",
+        "description": "tempfile",
+        "detail": "tempfile",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "ffmpeg",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "ffmpeg",
+        "description": "ffmpeg",
+        "detail": "ffmpeg",
+        "documentation": {}
+    },
+    {
+        "label": "whisper",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "whisper",
+        "description": "whisper",
+        "detail": "whisper",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "ApiError",
+        "kind": 6,
+        "importPath": "asset-processing-service.asset_processing_service.api_client",
+        "description": "asset-processing-service.asset_processing_service.api_client",
+        "peekOfCode": "class ApiError(Exception):\n    def __init__(self, message: str, status_code: int = None):\n        self.message = message\n        self.status_code = status_code\n        super().__init__(self.message)\nasync def fetch_jobs() -> List[AssetProcessingJob]:\n    try:\n        url = f\"{config.API_BASE_URL}/asset-processing-job\"\n        async with aiohttp.ClientSession() as session:\n            async with session.get(url, headers=HEADERS) as response:",
+        "detail": "asset-processing-service.asset_processing_service.api_client",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "kind": 6,
+        "importPath": "asset-processing-service.asset_processing_service.config",
+        "description": "asset-processing-service.asset_processing_service.config",
+        "peekOfCode": "class Config:\n    API_BASE_URL = os.getenv(\"API_BASE_URL\", \"http://localhost:3000/api\")\n    SERVER_API_KEY = get_required_env(\"SERVER_API_KEY\")\n    STUCK_JOB_THRESHOLD_SECONDS = int(os.getenv(\"STUCK_JOB_THRESHOLD_SECONDS\", \"30\"))\n    MAX_JOB_ATTEMPTS = int(os.getenv(\"MAX_JOB_ATTEMPTS\", \"3\"))\n    MAX_NUM_WORKERS = int(os.getenv(\"MAX_NUM_WORKERS\", \"2\"))\n    HEARTBEAT_INTERVAL_SECONDS = int(os.getenv(\"HEARTBEAT_INTERVAL_SECONDS\", \"10\"))\n    MAX_CHUNK_SIZE_BYTES = int(os.getenv(\"MAX_CHUNK_SIZE_BYTES\", str(24 * 1024 * 1024)))\n    # Local whisper model size: tiny, base, small, medium, large\n    OPENAI_MODEL = os.getenv(\"WHISPER_MODEL\", \"base\")",
+        "detail": "asset-processing-service.asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "get_required_env",
+        "kind": 2,
+        "importPath": "asset-processing-service.asset_processing_service.config",
+        "description": "asset-processing-service.asset_processing_service.config",
+        "peekOfCode": "def get_required_env(key: str) -> str:\n    value = os.getenv(key)\n    if not value:\n        raise ValueError(f\"Missing required environment variable: {key}\")\n    return value.strip().strip(\"'\\\"\")\nclass Config:\n    API_BASE_URL = os.getenv(\"API_BASE_URL\", \"http://localhost:3000/api\")\n    SERVER_API_KEY = get_required_env(\"SERVER_API_KEY\")\n    STUCK_JOB_THRESHOLD_SECONDS = int(os.getenv(\"STUCK_JOB_THRESHOLD_SECONDS\", \"30\"))\n    MAX_JOB_ATTEMPTS = int(os.getenv(\"MAX_JOB_ATTEMPTS\", \"3\"))",
+        "detail": "asset-processing-service.asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "kind": 5,
+        "importPath": "asset-processing-service.asset_processing_service.config",
+        "description": "asset-processing-service.asset_processing_service.config",
+        "peekOfCode": "config = Config()\nHEADERS = {\"Authorization\": f\"Bearer {config.SERVER_API_KEY}\"}",
+        "detail": "asset-processing-service.asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "HEADERS",
+        "kind": 5,
+        "importPath": "asset-processing-service.asset_processing_service.config",
+        "description": "asset-processing-service.asset_processing_service.config",
+        "peekOfCode": "HEADERS = {\"Authorization\": f\"Bearer {config.SERVER_API_KEY}\"}",
+        "detail": "asset-processing-service.asset_processing_service.config",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logger",
+        "kind": 2,
+        "importPath": "asset-processing-service.asset_processing_service.logger",
+        "description": "asset-processing-service.asset_processing_service.logger",
+        "peekOfCode": "def setup_logger():\n    logger = logging.getLogger()\n    logger.setLevel(logging.INFO)\n    # Create a formatter\n    formatter = logging.Formatter('%(asctime)s [%(levelname)s]: %(message)s')\n    # Create a console handler\n    console_handler = logging.StreamHandler(sys.stdout)\n    console_handler.setFormatter(formatter)\n    logger.addHandler(console_handler)\n    return logger",
+        "detail": "asset-processing-service.asset_processing_service.logger",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "asset-processing-service.asset_processing_service.logger",
+        "description": "asset-processing-service.asset_processing_service.logger",
+        "peekOfCode": "logger = setup_logger()",
+        "detail": "asset-processing-service.asset_processing_service.logger",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "asset-processing-service.asset_processing_service.main",
+        "description": "asset-processing-service.asset_processing_service.main",
+        "peekOfCode": "def main():\n    asyncio.run(async_main())\nif __name__ == \"__main__\":\n    main()",
+        "detail": "asset-processing-service.asset_processing_service.main",
+        "documentation": {}
+    },
+    {
+        "label": "AssetProcessingJob",
+        "kind": 6,
+        "importPath": "asset-processing-service.asset_processing_service.models",
+        "description": "asset-processing-service.asset_processing_service.models",
+        "peekOfCode": "class AssetProcessingJob(BaseModel):\n    id: str\n    assetId: str\n    status: Literal[\"created\", \"in_progress\", \"completed\", \"failed\", \"max_attempts_exceeded\"]\n    attempts: int\n    createdAt: datetime\n    updatedAt: datetime\n    lastHeartBeat: datetime\n    errorMessage: Optional[str] = None\nclass Asset(BaseModel):",
+        "detail": "asset-processing-service.asset_processing_service.models",
+        "documentation": {}
+    },
+    {
+        "label": "Asset",
+        "kind": 6,
+        "importPath": "asset-processing-service.asset_processing_service.models",
+        "description": "asset-processing-service.asset_processing_service.models",
+        "peekOfCode": "class Asset(BaseModel):\n    id: str\n    projectId: str\n    title: str\n    fileName: str\n    fileUrl: str\n    fileType: str\n    mimeType: str\n    size: int\n    content: Optional[str]",
+        "detail": "asset-processing-service.asset_processing_service.models",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "nextjs.node_modules.flatted.python.flatted",
+        "description": "nextjs.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i",
+        "detail": "nextjs.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "nextjs.node_modules.flatted.python.flatted",
+        "description": "nextjs.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i\ndef _object_keys(value):\n    for key in value:\n        yield key\ndef _is_array(value):",
+        "detail": "nextjs.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "nextjs.node_modules.flatted.python.flatted",
+        "description": "nextjs.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "nextjs.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "nextjs.node_modules.flatted.python.flatted",
+        "description": "nextjs.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "nextjs.node_modules.flatted.python.flatted",
+        "documentation": {}
+    }
+]
